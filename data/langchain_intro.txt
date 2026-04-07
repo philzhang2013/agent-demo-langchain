@@ -1,0 +1,16 @@
+LangChain 是什么？
+
+LangChain 是一个用于开发由大语言模型（LLM）驱动的应用程序的框架。
+它提供了一套工具和抽象，让开发者能够轻松地将语言模型与外部数据源、工具和工作流连接起来。
+
+LangChain 的核心组件包括：
+
+1. Model I/O：管理与语言模型的交互，包括提示词模板、模型封装和输出解析器。
+2. Retrieval：支持检索增强生成（RAG），包括文档加载器、文本切分器、向量存储和检索器。
+3. Chains：将多个组件组合成可复用的工作流。
+4. Agents：让语言模型能够自主决策并调用外部工具。
+5. Memory：管理对话历史，支持短期和长期记忆。
+6. LangGraph：用于构建复杂的多步骤、有状态的应用程序。
+
+LangChain 本身不提供模型，而是作为一个编排层，支持接入 OpenAI、Claude、Kimi、通义千问等多种大模型。
+开发者可以用 LCEL（LangChain Expression Language）以声明式的方式组合各个组件，例如 prompt | model | parser。

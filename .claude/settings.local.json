@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(source:*)",
+      "Bash(,:*)",
+      "Bash(rm:*)",
+      "Bash(venv/bin/pip install:*)",
+      "Bash(venv/bin/python:*)",
+      "Bash(printf 你好，我叫张三\\\\n你好张三，你叫什么名字\\\\nexit\\\\n:*)",
+      "Bash(printf:*)",
+      "Bash(venv/bin/pytest:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
